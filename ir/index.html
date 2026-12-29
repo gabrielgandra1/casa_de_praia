@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Casa de praia</title>
+<script>
+// O QR code do cartão abre esta página, e ela leva para o endereço abaixo.
+// Para trocar o destino, mude só o texto entre as aspas. Exemplo: 'https://www.meudominio.com.br/'
+// '../' significa: o site que está neste mesmo repositório.
+const DESTINO = '../';
+location.replace(new URL(DESTINO, location.href));
+</script>
+</head>
+<body style="font:18px system-ui,sans-serif;padding:32px">
+<p><a id="a" href="../">Abrir o site da casa de praia</a></p>
+<script>document.getElementById('a').href = DESTINO;</script>
+</body>
+</html>
